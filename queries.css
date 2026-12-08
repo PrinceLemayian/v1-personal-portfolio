@@ -409,3 +409,67 @@
     padding: 0.4rem 1rem;
   }
 }
+
+/* CONTACT FORM & NEWSLETTER — responsive */
+
+@media (max-width: 75em) {
+  .contact-form {
+    padding: 3.2rem 3.2rem;
+  }
+
+  .newsletter__container {
+    gap: 4.8rem;
+  }
+
+  .newsletter__heading {
+    font-size: 2.6rem;
+  }
+}
+
+@media (max-width: 54em) {
+  .newsletter__container {
+    grid-template-columns: 1fr;
+    gap: 3.2rem;
+    text-align: center;
+  }
+
+  .newsletter-form {
+    max-width: 52rem;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .newsletter-btn {
+    align-self: center;
+  }
+}
+
+@media (max-width: 44em) {
+  .contact-form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 2.8rem 2.4rem;
+  }
+
+  .form-btn {
+    align-self: stretch;
+    justify-content: center;
+  }
+
+  .newsletter__heading {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 34em) {
+  .contact-form {
+    padding: 2.4rem 1.8rem;
+  }
+
+  .newsletter-btn {
+    align-self: stretch;
+    text-align: center;
+  }
+}

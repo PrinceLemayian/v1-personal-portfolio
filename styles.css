@@ -541,3 +541,162 @@ body {
   background-color: #e8e6f5;
   color: #4a3a8a;
 }
+
+/* ======================== */
+/* CONTACT FORM             */
+/* ======================== */
+
+.contact-form {
+  width: 100%;
+  max-width: 68rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 3.2rem auto 0 auto;
+  background-color: #fff;
+  padding: 3.6rem 4rem;
+  border-radius: 12px;
+  box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
+  border: 1px solid #e0e0e0;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.form-label {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #14697a;
+  letter-spacing: 0.02em;
+}
+
+.form-input {
+  font-family: inherit;
+  font-size: 1.6rem;
+  color: #41342d;
+  background-color: #f8f8f8;
+  border: 1px solid #d4e8ec;
+  border-radius: 8px;
+  padding: 1.2rem 1.6rem;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  outline: none;
+  width: 100%;
+}
+
+.form-input::placeholder {
+  color: #aab8ba;
+}
+
+.form-input:focus {
+  border-color: #29b5d1;
+  box-shadow: 0 0 0 3px rgba(41, 181, 209, 0.15);
+  background-color: #fff;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 14rem;
+  line-height: 1.6;
+}
+
+.form-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #d66c37;
+  padding: 1.4rem 3rem;
+  font-size: 1.7rem;
+}
+
+.form-btn:hover,
+.form-btn:active {
+  background-color: #f88246;
+}
+
+.form-btn__icon {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+/* ======================== */
+/* NEWSLETTER SECTION       */
+/* ======================== */
+
+.section-newsletter {
+  background: linear-gradient(135deg, #14697a, #1a8fa5);
+  padding: 6.4rem 2rem;
+}
+
+.newsletter__container {
+  max-width: 100rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6.4rem;
+}
+
+.newsletter__heading {
+  font-size: 3rem;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.newsletter__subtext {
+  font-size: 1.6rem;
+  color: #c8edf3;
+  line-height: 1.7;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.form-label--light {
+  color: #c8edf3;
+}
+
+.form-input--light {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+.form-input--light::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.form-input--light:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+}
+
+.newsletter-btn {
+  align-self: flex-start;
+  background-color: #e4af96;
+  color: #833a15;
+  font-size: 1.7rem;
+  padding: 1.4rem 3.2rem;
+  font-weight: 700;
+}
+
+.newsletter-btn:hover,
+.newsletter-btn:active {
+  background-color: #f5c5ac;
+  color: #5c290f;
+}
