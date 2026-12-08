@@ -434,3 +434,110 @@ body {
   color: #555;
   font-style: italic;
 }
+
+/* SKILLS TABLE */
+.skills-table__heading {
+  font-size: 2.4rem;
+  color: #14697a;
+  text-align: center;
+  margin: 4.8rem auto 2.4rem auto;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.skills-table__wrapper {
+  max-width: 90rem;
+  margin: 0 auto 4.8rem auto;
+  padding: 0 2rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
+  font-size: 1.6rem;
+}
+
+.skills-table thead tr {
+  background: linear-gradient(135deg, #14697a, #29b5d1);
+  color: #fff;
+}
+
+.skills-table th {
+  padding: 1.6rem 2.4rem;
+  text-align: left;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.skills-table tbody tr {
+  background-color: #fff;
+  border-bottom: 1px solid #e8f4f7;
+  transition: background-color 0.25s;
+}
+
+.skills-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.skills-table tbody tr:nth-child(even) {
+  background-color: #f3fbfc;
+}
+
+.skills-table tbody tr:hover {
+  background-color: #e6f2f5;
+}
+
+.skills-table td {
+  padding: 1.6rem 2.4rem;
+  color: #41342d;
+  vertical-align: middle;
+}
+
+.stack-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 600;
+  color: #14697a;
+  white-space: nowrap;
+}
+
+.table-icon {
+  width: 2rem;
+  height: 2rem;
+  color: #d66c37;
+  flex-shrink: 0;
+}
+
+/* Proficiency badges */
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1.4rem;
+  border-radius: 50px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.badge--strong {
+  background-color: #d1f0f5;
+  color: #0e5460;
+}
+
+.badge--learning {
+  background-color: #fde8d8;
+  color: #833a15;
+}
+
+.badge--exploring {
+  background-color: #e8e6f5;
+  color: #4a3a8a;
+}
