@@ -240,7 +240,22 @@ body {
 
 .project-card__image {
   width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
   display: block;
+}
+
+.project-card__image-placeholder {
+  align-items: center;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #dbeff3, #f3e4dd);
+  color: #14697a;
+  display: flex;
+  font-size: 1.6rem;
+  font-weight: 600;
+  justify-content: center;
+  width: 100%;
 }
 
 .project-card {
