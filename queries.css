@@ -26,7 +26,7 @@
 
 @media (max-width: 75em) {
 
-    .html {
+    html {
         font-size: 56.25%;
     }
 
@@ -99,7 +99,7 @@
 
 @media (max-width: 54em) {
 
-    .html {
+    html {
         font-size: 50%;
     }
 
@@ -272,23 +272,24 @@
     }
 
     .header__nav {
-        background-color: rgba(255, 255, 255, 0.9);
-    -webkit-backdrop-filter: blur(5px);
-    backdrop-filter: blur(10px);
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    transform: translateX(100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.5s ease-in;
-
-    opacity: 0;
-    pointer-events: none;
-    visibility: hidden;
+        background-color: rgba(255, 255, 255, 0.88);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+        position: fixed;
+        z-index: 999;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        transform: translateX(100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: opacity 0.5s ease-in, transform 0.5s ease-in, visibility 0.5s;
+        opacity: 0;
+        pointer-events: none;
+        visibility: hidden;
 
     }
 
