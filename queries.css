@@ -473,3 +473,20 @@
     text-align: center;
   }
 }
+
+/* TECHNIQUES TABLE — responsive */
+@media (max-width: 54em) {
+  .techniques-list li {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 34em) {
+  .techniques-table__project {
+    white-space: normal;
+  }
+
+  .techniques-list li {
+    font-size: 1.3rem;
+  }
+}

@@ -700,3 +700,42 @@ body {
   background-color: #f5c5ac;
   color: #5c290f;
 }
+
+/* ======================== */
+/* TECHNIQUES TABLE         */
+/* ======================== */
+
+.techniques-table__project {
+  white-space: nowrap;
+  font-weight: 700;
+  vertical-align: top;
+  padding-top: 1.8rem;
+}
+
+.techniques-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 0;
+  margin: 0;
+}
+
+.techniques-list li {
+  font-size: 1.5rem;
+  color: #41342d;
+  padding-left: 1.6rem;
+  position: relative;
+  line-height: 1.4;
+}
+
+.techniques-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background-color: #d66c37;
+}
